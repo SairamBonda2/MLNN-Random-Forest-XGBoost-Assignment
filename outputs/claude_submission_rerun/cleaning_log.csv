@@ -1,0 +1,27 @@
+step,column,rows_affected,decision
+format,Pregnancies,43,"stripped surrounding quotes, kept value"
+missing-token,Pregnancies,25,"'?', 'missing' or blank cell -> NaN (imputed later)"
+format,Glucose,66,"stripped unit suffix (mg/dL), kept value"
+missing-token,Glucose,34,"'?', 'missing' or blank cell -> NaN (imputed later)"
+format,BloodPressure,67,"stripped unit suffix (mmHg), kept value"
+missing-token,BloodPressure,21,"'?', 'missing' or blank cell -> NaN (imputed later)"
+format,Insulin,16,text 'zero' -> 0 (then handled by zero rule)
+missing-token,Insulin,47,"'?', 'missing' or blank cell -> NaN (imputed later)"
+format,BMI,58,"stripped unit suffix (kg/m2), kept value"
+format,BMI,27,"decimal comma -> decimal point, kept value"
+missing-token,BMI,21,"'?', 'missing' or blank cell -> NaN (imputed later)"
+format,DiabetesPedigree,37,"stripped surrounding quotes, kept value"
+format,DiabetesPedigree,82,"decimal comma -> decimal point, kept value"
+target,Outcome,220,13 spellings (Pos/Positive/Yes/true/1 ; Neg/Negative/No/false/0) mapped to 0/1; no rows lost
+duplicates,all,8,exact duplicate rows removed (positions 768..775) - copies would sit in both train and test
+invalid,BloodPressure,9,negative value (-999 sentinel or sign error) is impossible -> NaN (row kept)
+invalid,Age,1,negative value (-999 sentinel or sign error) is impossible -> NaN (row kept)
+invalid,Age,1,age > 110 (e.g. 500) is impossible -> NaN (row kept)
+invalid,Glucose,5,0 is physiologically impossible (missing-value code) -> NaN
+invalid,BloodPressure,33,0 is physiologically impossible (missing-value code) -> NaN
+invalid,SkinThickness,227,0 is physiologically impossible (missing-value code) -> NaN
+invalid,Insulin,363,0 is physiologically impossible (missing-value code) -> NaN
+invalid,BMI,10,0 is physiologically impossible (missing-value code) -> NaN
+kept,Pregnancies,108,0 pregnancies is valid -> kept
+kept,SkinThickness/Insulin,0,"extreme but plausible values (Skin 99, Insulin 846) kept; tree models are robust to outliers"
+result,all,768,final analysis dataset: 768 rows x 8 predictors; no row dropped except duplicates

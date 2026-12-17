@@ -1,0 +1,33 @@
+Split,Model,Type,Feature,Importance
+80:20,Random Forest,builtin,BloodPressure,0.02507401822428499
+80:20,Random Forest,builtin,SkinThickness,0.03675580798109847
+80:20,Random Forest,builtin,Pregnancies,0.04288471834334854
+80:20,Random Forest,builtin,DiabetesPedigree,0.059413976895556095
+80:20,Random Forest,builtin,Insulin,0.06774629857655019
+80:20,Random Forest,builtin,Age,0.12631328043118117
+80:20,Random Forest,builtin,BMI,0.19393440974204318
+80:20,Random Forest,builtin,Glucose,0.4478774898059373
+80:20,XGBoost,builtin,BloodPressure,0.07102911174297333
+80:20,XGBoost,builtin,Pregnancies,0.08022002875804901
+80:20,XGBoost,builtin,SkinThickness,0.08278831094503403
+80:20,XGBoost,builtin,DiabetesPedigree,0.08758798241615295
+80:20,XGBoost,builtin,BMI,0.13722319900989532
+80:20,XGBoost,builtin,Age,0.13905693590641022
+80:20,XGBoost,builtin,Insulin,0.15630659461021423
+80:20,XGBoost,builtin,Glucose,0.2457878291606903
+70:30,Random Forest,builtin,BloodPressure,0.028090307885202184
+70:30,Random Forest,builtin,SkinThickness,0.03208893938734769
+70:30,Random Forest,builtin,Pregnancies,0.05664401334404014
+70:30,Random Forest,builtin,DiabetesPedigree,0.05942987866633918
+70:30,Random Forest,builtin,Insulin,0.06838034151003926
+70:30,Random Forest,builtin,Age,0.13693509611522076
+70:30,Random Forest,builtin,BMI,0.16640525897113792
+70:30,Random Forest,builtin,Glucose,0.45202616412067287
+70:30,XGBoost,builtin,DiabetesPedigree,0.08318459987640381
+70:30,XGBoost,builtin,BloodPressure,0.08702792972326279
+70:30,XGBoost,builtin,SkinThickness,0.08850064128637314
+70:30,XGBoost,builtin,Pregnancies,0.10036247223615646
+70:30,XGBoost,builtin,Insulin,0.1320810168981552
+70:30,XGBoost,builtin,Age,0.13422352075576782
+70:30,XGBoost,builtin,BMI,0.1374741941690445
+70:30,XGBoost,builtin,Glucose,0.23714561760425568
